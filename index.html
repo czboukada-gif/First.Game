@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rc Pp Sc.Game</title>
+  <link rel="stylesheet" href="09-Rc Pp Sc DOM.css">
+</head>
+
+<body>
+
+  <h1>Rock Paper Scissors Game</h1>
+  <p class="welcome">Welcome</p>
+  <p>
+  <button 
+  class="moves"
+  onclick="
+      const comMove = PickCompMove() ; 
+      PlayGame('Rock') ;
+      DisplayResult();
+      DisplayMoves('Rock');    
+  ">
+    <img src="Rock-emoji.png" class="rock">
+  </button>
+
+  <button
+  class="moves"
+  onclick="
+      comMove = PickCompMove() ;
+      PlayGame('Paper');
+      DisplayResult(); 
+      DisplayMoves('Paper');   
+  ">
+    <img src="Paper-emoji.png" class="rock">
+  </button>
+
+  <button
+  class="moves"
+  onclick="
+      comMove = PickCompMove() ;
+      PlayGame('Scissors') ; 
+      DisplayResult();
+      DisplayMoves('Scissors'); 
+  ">
+    <img src="Scissors-emoji.png" class="rock">
+  </button>
+  </p>
+  <p class="js-result"></p>
+  <div class="moves-div">
+  <p class="js-moves">
+  </p>
+  </div>
+
+  <p class="js-score"></p>
+<p>
+  <button class="reset-butt" onclick="
+                  score.Wins = 0 ;
+                  score.Losses = 0 ;
+                  score.Ties = 0 ;
+                  localStorage.removeItem('score');
+                  DisplayScore() ;
+                  ">
+    Reset Score
+  </button>
+</p>
+
+<p class="copyright">
+  Copyright © 2026 [Rc Pp Sc.Game]. All rights reserved. | Contact: cz.boukada@ensta.edu.dz
+</p>
+  <script src="09-Rc Pp Sc DOM.js">
+
+  </script>
+</body>
+</html>
